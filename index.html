@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura Esthetics | Premium Beauty Center</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+GO:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="light-mode">
+
+    <nav class="navbar">
+        <div class="container flex-nav">
+            <div class="logo">AURA<span>ESTHETICS</span></div>
+            <div class="nav-right">
+                <div class="lang-switcher">
+                    <span onclick="changeLanguage('ka')" class="lang-btn active">KA</span>
+                    <span onclick="changeLanguage('en')" class="lang-btn">EN</span>
+                    <span onclick="changeLanguage('ru')" class="lang-btn">RU</span>
+                </div>
+                <button id="theme-toggle" class="theme-btn"><i class="fas fa-moon"></i></button>
+                <a href="tel:+995555000000" class="call-btn"><i class="fas fa-phone-alt"></i> <span>555 00 00 00</span></a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 id="hero-title">აღმოაჩინე შენი <br> <span>ბუნებრივი</span> სილამაზე</h1>
+                <a href="#services" class="primary-btn" id="hero-btn">ჩვენი სერვისები</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title" id="sec-title">პროცედურები</h2>
+            <div class="service-grid" id="service-container"></div>
+        </div>
+    </section>
+
+    <div id="service-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <div class="modal-body">
+                <div class="modal-left-slider">
+                    <div id="modal-slides" class="slides-container"></div>
+                    <button class="slider-btn prev" onclick="moveSlide(-1)">&#10094;</button>
+                    <button class="slider-btn next" onclick="moveSlide(1)">&#10095;</button>
+                    <div id="slide-dots" class="dots-container"></div>
+                </div>
+                <div class="modal-text">
+                    <h2 id="modal-title"></h2>
+                    <p id="modal-desc"></p>
+                    <div class="modal-meta">
+                        <p><strong id="m-tech-label">აპარატი:</strong> <span id="modal-tech"></span></p>
+                        <p><strong id="m-price-label">ფასი:</strong> <span id="modal-price"></span></p>
+                    </div>
+                    <div class="modal-actions">
+                        <a href="https://wa.me/995555000000" target="_blank" class="primary-btn" id="modal-book-btn">ჩაწერა</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-col">
+                    <div class="logo">AURA<span>ESTHETICS</span></div>
+                    <p id="footer-about">თქვენი სილამაზე ჩვენი პრიორიტეტია.</p>
+                </div>
+                <div class="footer-col">
+                    <h4 id="footer-contact-title">კონტაქტი</h4>
+                    <ul class="footer-info">
+                        <li><i class="fas fa-map-marker-alt"></i> ქუთაისი, წერეთლის #45</li>
+                        <li><i class="fas fa-map-marker-alt"></i> ქუთაისი, წერეთლის #45</li>
+                        <li><i class="fas fa-phone-alt"></i> +995 555 00 00 00</li>
+                        <li><i class="fas fa-phone-alt"></i> +995 555 00 00 00</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 id="footer-social-title">გამოგვყევით</h4>
+                    <div class="socials">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Aura Esthetics. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
